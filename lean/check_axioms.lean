@@ -1,0 +1,17 @@
+import MaxwellPositive
+
+#print axioms MaxwellPositive.hessHd_trace_zero
+#print axioms MaxwellPositive.hasDerivAt_Hd_x
+#print axioms MaxwellPositive.hasDerivAt_Hd_y
+#print axioms MaxwellPositive.hasDerivAt_Hd_z
+#print axioms MaxwellPositive.critPt_injective
+#print axioms MaxwellPositive.critPt_grad_zero
+#print axioms MaxwellPositive.critPt_hess_det_ne_zero
+#print axioms MaxwellPositive.dft_decouple
+#print axioms MaxwellPositive.spherical_submersion_dual_injective
+#print axioms MaxwellPositive.critCount_eq_sum
+#print axioms MaxwellPositive.two_mul_chargeCount_le
+#print axioms MaxwellPositive.beats_linear_10n_at_21
+#print axioms MaxwellPositive.beats_linear_10n_all_ge_21
+#print axioms MaxwellPositive.asymptotic_constant_tendsto
+#print axioms MaxwellPositive.beats_kintali_by_2621x
