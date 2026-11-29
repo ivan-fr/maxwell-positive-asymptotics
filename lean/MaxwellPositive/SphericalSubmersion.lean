@@ -1,16 +1,15 @@
 import Mathlib
 
 /-!
-# Sharp Spherical D-Design Submersion Theorem (All D ≥ 1)
+# Sharp Spherical D-Design Submersion Theorem (Dual Injectivity, All D ≥ 1)
 
 We formalize the 12-line Hermite–Fourier root-counting proof establishing that
 at the explicit positive Gauss–Legendre spherical `D`-design on `S²` with
   `K = D / 2 + 1` latitudes `t₁, ..., t_K ∈ (-1, 1)` and `M = D + 1` longitudes
   `θ_s = 2 π s / (D + 1)` (total `n(D) = (⌊D/2⌋ + 1)(D + 1) = (1/2) D² + O(D)` points),
-the differential of the degree-`D` spherical harmonic moment map with respect to
-`(δw, δt, δθ)` on `S²` is **surjective** onto the full `(D + 1)² - 1`-dimensional
-space of spherical harmonics of degrees `1, ..., D` — proved via injectivity of
-its transpose (dual evaluation map).
+the dual evaluation map of the degree-`D` spherical harmonic moment map with respect
+to `(δw, δt, δθ)` on `S²` is **injective** on the full `(D + 1)² - 1`-dimensional
+space of spherical harmonics of degrees `1, ..., D`.
 -/
 
 namespace MaxwellPositive

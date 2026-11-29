@@ -34,9 +34,11 @@ lake env lean check_axioms.lean
 ```
 
 Modules in `lean/MaxwellPositive/`:
-- `ComplexHarmonicLattice.lean` — 3D harmonicity, exact `HasDerivAt` gradients, distinctness, vanishing gradient, and strict nondegeneracy (`det Hess ≠ 0`) for all $d \ge 3$.
-- `SphericalSubmersion.lean` — mod-$(D+1)$ DFT decoupling, simple & Hermite double-root counting, and full-rank dual injectivity for all $D \ge 1$.
+- `ComplexHarmonicLattice.lean` — 3D harmonicity, exact `HasDerivAt` gradients, distinctness, vanishing gradient, and strict nondegeneracy (`det Hess ≠ 0`) for all odd-parity scale harmonics `H_d` ($d \ge 3$).
+- `SphericalSubmersion.lean` — mod-$(D+1)$ DFT decoupling, simple & Hermite double-root counting, and dual injectivity (`spherical_submersion_dual_injective`) for all $D \ge 1$.
 - `AsymptoticBound.lean` — exact $\frac{1}{3}D(D-1)(D-2)$ summation, $N(D) > 10\,n(D)$ for all $D \ge 21$, $\lim_{D\to\infty} N(D)/n(D)^{3/2} = \frac{2\sqrt{2}}{3}$, and $> 2{,}621\times$ comparison against Kintali (2026).
+
+*Verification scope (analytically proved on paper, not formalized in Lean):* the 3D Coulomb potential $V(x) = \sum q_j / \|x - a_j\|$ and its multipole expansion, finite-dimensional duality $\to$ surjectivity of $d\Phi_D$ and local right inverse (submersion theorem), the $C^2$ off-scale tail bounds, and the Implicit Function Theorem persistence to finite positive $S^2$ Coulomb potentials (independently certified below in Rust for $D = 4, 5, 6$). See also the expanded successor repository [`maxwell-positive-asymptotics-v2`](https://github.com/ivan-fr/maxwell-positive-asymptotics-v2), which additionally formalizes even-parity scale harmonics (`HdEven`), all 9 second-partial `HasDerivAt` proofs, `nestedH_rescale`, and the all-$n$ asymptotic limit.
 
 ### 2. Pure-Rust Certifier (`pandsysroots 0.34.0` + 768/1024-bit Pandrosion V31 + 3D Krawczyk)
 
